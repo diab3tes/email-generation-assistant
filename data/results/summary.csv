@@ -1,0 +1,3 @@
+model,fact_coverage,tone_adherence,format_compliance,composite,runs,errors
+gemini-2.5-flash,1.0,1.0,0.88,0.964,10,0
+gemma-4-31b-it,1.0,0.975,0.985,0.988,10,0
