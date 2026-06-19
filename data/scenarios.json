@@ -1,0 +1,130 @@
+[
+  {
+    "id": "S01_meeting_followup",
+    "intent": "Follow up after a client meeting to confirm the agreed next steps.",
+    "key_facts": [
+      "We agreed to deliver the revised proposal by July 3.",
+      "Aisha will coordinate the technical review.",
+      "The next check-in call is booked for June 27 at 2:00 PM.",
+      "This message is from Daniel Brooks, Account Lead."
+    ],
+    "tone": "formal",
+    "target_length": "medium",
+    "reference_email": "Dear Team,\n\nThank you for a productive meeting earlier today. I am writing to confirm the next steps we agreed upon.\n\nWe will deliver the revised proposal by July 3, and Aisha will coordinate the technical review in the meantime. To keep us on schedule, our next check-in call is booked for June 27 at 2:00 PM.\n\nPlease let me know if any adjustments are needed beforehand. I look forward to speaking with you then.\n\nBest regards,\nDaniel Brooks\nAccount Lead"
+  },
+  {
+    "id": "S02_proposal_details",
+    "intent": "Request additional details about a vendor's proposal before making a decision.",
+    "key_facts": [
+      "We received your proposal dated June 12.",
+      "We need a detailed breakdown of the implementation costs.",
+      "Please confirm whether onboarding support is included.",
+      "We would appreciate the information by June 25."
+    ],
+    "tone": "professional",
+    "target_length": "medium",
+    "reference_email": "Hello,\n\nThank you for sending your proposal dated June 12; we have reviewed it with interest. Before we make a final decision, we would appreciate some additional detail.\n\nSpecifically, could you provide a detailed breakdown of the implementation costs, and confirm whether onboarding support is included in the quoted price? Receiving this by June 25 would allow us to complete our evaluation on schedule.\n\nThank you in advance for your help — we look forward to your response.\n\nKind regards,\nThe Procurement Team"
+  },
+  {
+    "id": "S03_billing_apology",
+    "intent": "Apologize to a customer for a billing error and explain the resolution.",
+    "key_facts": [
+      "The customer was overcharged $48 on their May invoice.",
+      "The error was caused by a duplicate subscription charge.",
+      "A full refund has been issued and will appear within 5 business days.",
+      "This message is from Priya Nair, Customer Support."
+    ],
+    "tone": "empathetic",
+    "target_length": "medium",
+    "reference_email": "Dear Customer,\n\nI am very sorry for the billing error on your May invoice, and I completely understand how unsettling an unexpected charge can be. After looking into it, I found that you were overcharged $48 because of a duplicate subscription charge on our end.\n\nI want to make this right straight away: a full refund has already been issued, and it should appear in your account within 5 business days.\n\nThank you for your patience, and please don't hesitate to reach out if there is anything else I can help with.\n\nWarm regards,\nPriya Nair\nCustomer Support"
+  },
+  {
+    "id": "S04_cold_outreach",
+    "intent": "Send a cold outreach email introducing our analytics tool and requesting a short meeting.",
+    "key_facts": [
+      "Our tool reduced reporting time by 40% for similar teams.",
+      "We offer a free 30-minute demo.",
+      "I am available next Tuesday or Wednesday afternoon.",
+      "This message is from Marco Silva, Solutions Consultant."
+    ],
+    "tone": "persuasive",
+    "target_length": "medium",
+    "reference_email": "Hi there,\n\nI will keep this brief. Teams like yours often lose hours each week stitching reports together — and that is exactly the problem our analytics tool solves. For similar teams, it has cut reporting time by 40%.\n\nI would love to show you how it works in a free 30-minute demo. I am available next Tuesday or Wednesday afternoon — would either of those work for you?\n\nLooking forward to connecting.\n\nBest,\nMarco Silva\nSolutions Consultant"
+  },
+  {
+    "id": "S05_team_update",
+    "intent": "Send a quick internal update to the team about the website redesign project.",
+    "key_facts": [
+      "The new homepage goes live on Monday.",
+      "We are still waiting on final copy from the marketing team.",
+      "Please test the staging site before Friday."
+    ],
+    "tone": "casual",
+    "target_length": "short",
+    "reference_email": "Hey team,\n\nQuick update on the website redesign: the new homepage goes live on Monday! The main thing still outstanding is the final copy from the marketing team, which we are chasing.\n\nIn the meantime, please test the staging site before Friday so we can catch any issues early.\n\nThanks, everyone!"
+  },
+  {
+    "id": "S06_partnership_decline",
+    "intent": "Decline a partnership proposal politely while leaving the door open for the future.",
+    "key_facts": [
+      "We have decided not to move forward this quarter.",
+      "Our current roadmap is fully committed through Q3.",
+      "We would welcome revisiting the conversation in the fall.",
+      "This message is from Helen Cho, Partnerships."
+    ],
+    "tone": "diplomatic",
+    "target_length": "medium",
+    "reference_email": "Dear Team,\n\nThank you for sharing your partnership proposal and for the care that clearly went into it. After careful consideration, we have decided not to move forward this quarter, as our current roadmap is fully committed through Q3.\n\nI want to stress that this is a matter of timing rather than fit. We would genuinely welcome the chance to revisit the conversation in the fall, when we will have more capacity to give it the attention it deserves.\n\nThank you again, and I hope we can reconnect soon.\n\nBest regards,\nHelen Cho\nPartnerships"
+  },
+  {
+    "id": "S07_overdue_reminder",
+    "intent": "Remind a contractor about an overdue deliverable that is blocking the team.",
+    "key_facts": [
+      "The signed contract was due yesterday, June 18.",
+      "We cannot start development until it is received.",
+      "Please send it by 12:00 PM today.",
+      "This message is from Sam Reyes, Project Manager."
+    ],
+    "tone": "urgent",
+    "target_length": "short",
+    "reference_email": "Hi,\n\nI need to flag something time-sensitive. The signed contract was due yesterday, June 18, and we have not yet received it. We cannot start development until it is in hand, so this is now blocking the team.\n\nCould you please send the signed copy by 12:00 PM today? If there is a holdup I should know about, tell me right away and we will sort it out.\n\nThanks,\nSam Reyes\nProject Manager"
+  },
+  {
+    "id": "S08_interview_thanks",
+    "intent": "Thank an interviewer after a job interview and reaffirm your interest in the role.",
+    "key_facts": [
+      "We met on Thursday for the Senior Data Analyst role.",
+      "I enjoyed discussing the customer churn project.",
+      "I am very enthusiastic about joining the team.",
+      "This message is from Jordan Lee."
+    ],
+    "tone": "appreciative",
+    "target_length": "short",
+    "reference_email": "Dear Hiring Team,\n\nThank you for taking the time to meet with me on Thursday to discuss the Senior Data Analyst role. I especially enjoyed digging into the customer churn project — it is exactly the kind of work I find energizing.\n\nOur conversation only deepened my enthusiasm about joining the team, and I would be thrilled to contribute.\n\nWith appreciation,\nJordan Lee"
+  },
+  {
+    "id": "S09_supplier_escalation",
+    "intent": "Escalate a recurring late-delivery problem to a supplier and request a corrective plan.",
+    "key_facts": [
+      "This is the third late shipment in two months.",
+      "Order #7741 arrived 6 days late.",
+      "We need a corrective action plan by June 30.",
+      "This message is from Dana Whitfield, Operations Manager."
+    ],
+    "tone": "assertive",
+    "target_length": "medium",
+    "reference_email": "Dear Supplier,\n\nI am writing to raise a serious and recurring issue. This is now the third late shipment in two months — most recently, order #7741 arrived 6 days late. These delays are disrupting our operations and are no longer acceptable.\n\nI need a corrective action plan from your team by June 30 that sets out concretely how you will prevent further delays. I would appreciate your prompt attention to this matter.\n\nRegards,\nDana Whitfield\nOperations Manager"
+  },
+  {
+    "id": "S10_reschedule",
+    "intent": "Ask to reschedule a meeting and propose two alternative times.",
+    "key_facts": [
+      "I need to move our Wednesday 10 AM meeting.",
+      "I am free Thursday at 11 AM or Friday at 9 AM.",
+      "Apologies for the short notice."
+    ],
+    "tone": "friendly",
+    "target_length": "short",
+    "reference_email": "Hi,\n\nApologies for the short notice, but I need to move our Wednesday 10 AM meeting — something came up that I cannot shift.\n\nWould Thursday at 11 AM or Friday at 9 AM work for you instead? I am happy with either, so just let me know what is easiest on your end.\n\nThanks so much for understanding!\n\nCheers"
+  }
+]

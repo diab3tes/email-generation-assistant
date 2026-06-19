@@ -1,0 +1,24 @@
+# --- Core API ---
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29
+
+# --- LLM SDK (official, unified Google GenAI) ---
+google-genai>=2.0,<3.0
+
+# --- Robust parsing of model JSON output ---
+json-repair>=0.25
+
+# --- Validation & configuration ---
+pydantic>=2.5,<3.0
+pydantic-settings>=2.2
+python-dotenv>=1.0
+
+# --- Evaluation ---
+pandas>=2.0
+
+# --- Dev / testing ---
+pytest>=8.0
+
+# --- Report (PDF) generation: python scripts/build_report_pdf.py ---
+markdown>=3.5
+xhtml2pdf>=0.2.11
